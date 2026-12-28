@@ -13,13 +13,13 @@ A small audiopack to try out the new audiopack feature of [QR Jukebox](https://g
 
 | No. | Title | Artist | License | Source file | Track QR content | Track QR |
 |:---:|---|---|---|---|---|
-| 001 | BigBand Sound | Jonas Dorn | CC0 | [MP3](https://cdn.openmusic.academy/media-library/big-band-sound-7KJs9SWwA4qqKiaRs9KMHJ.mp3) | `https://example.org/qrjdemo/001` | ![QR for track001](qrcodes/track_001.png) |
-| 002 | Glitter On The Dancefloor (Disco) | Johannes Söllner | CC0 | [MP3](https://cdn.openmusic.academy/media-library/glitter-on-the-dancefloor-disco-7VbAU7fcDxMPuUqwtkUpuf.mp3) | `https://example.org/qrjdemo/002` | ![QR for track002](qrcodes/track_002.png) |
-| 003 | Summer Breeze (Pop) | Florian Simon | CC0 | [MP3](https://cdn.openmusic.academy/media-library/summer-breeze-pop-h4Jj4KABzvzn5HFFQeg6Cp.mp3) | `https://example.org/qrjdemo/003` |  ![QR for track003](qrcodes/track_003.png) |
-| 004 | Waldszene | Thomas Doyeong Kim | CC0 | [MP3](https://cdn.openmusic.academy/media-library/waldszene-GTcGERn5kQTfyN66Si8Wq6.mp3) | `https://example.org/qrjdemo/004` | ![QR for track004](qrcodes/track_00Setup4.png) |
-| 005 | Beautiful Day | Loic Djoufack | CC0 | [MP3](https://cdn.openmusic.academy/media-library/beautiful-day-yvrnPmfpeB1hAtJ9R7NQLj.mp3) | `https://example.org/qrjdemo/005` | ![QR for track005](qrcodes/track_005.png) |
-| 006 | Sad piano | Jana Schmidt | CC0 | [MP3](https://cdn.openmusic.academy/media-library/sad-piano-3anYXz2CAMArL3Azd4hYEi.mp3) | `https://example.org/qrjdemo/006` | ![QR for track006](qrcodes/track_006.png) |
-| 007 | Kabarettmusik | Michael Pinkas | CC0 | [MP3](https://cdn.openmusic.academy/media-library/kabarettmusik-814aZvP1odZ6HRHVbwjtw4.mp3) | `https://example.org/qrjdemo/007` | ![QR for track007](qrcodes/track_007.png) |
+| 001 | BigBand Sound | Jonas Dorn | CC0 | [MP3](https://cdn.openmusic.academy/media-library/big-band-sound-7KJs9SWwA4qqKiaRs9KMHJ.mp3) | `https://example.com/qrjdemo/001` | ![QR for track001](qrcodes/track_001.png) |
+| 002 | Glitter On The Dancefloor (Disco) | Johannes Söllner | CC0 | [MP3](https://cdn.openmusic.academy/media-library/glitter-on-the-dancefloor-disco-7VbAU7fcDxMPuUqwtkUpuf.mp3) | `https://example.com/qrjdemo/002` | ![QR for track002](qrcodes/track_002.png) |
+| 003 | Summer Breeze (Pop) | Florian Simon | CC0 | [MP3](https://cdn.openmusic.academy/media-library/summer-breeze-pop-h4Jj4KABzvzn5HFFQeg6Cp.mp3) | `https://example.com/qrjdemo/003` |  ![QR for track003](qrcodes/track_003.png) |
+| 004 | Waldszene | Thomas Doyeong Kim | CC0 | [MP3](https://cdn.openmusic.academy/media-library/waldszene-GTcGERn5kQTfyN66Si8Wq6.mp3) | `https://example.com/qrjdemo/004` | ![QR for track004](qrcodes/track_00Setup4.png) |
+| 005 | Beautiful Day | Loic Djoufack | CC0 | [MP3](https://cdn.openmusic.academy/media-library/beautiful-day-yvrnPmfpeB1hAtJ9R7NQLj.mp3) | `https://example.com/qrjdemo/005` | ![QR for track005](qrcodes/track_005.png) |
+| 006 | Sad piano | Jana Schmidt | CC0 | [MP3](https://cdn.openmusic.academy/media-library/sad-piano-3anYXz2CAMArL3Azd4hYEi.mp3) | `https://example.com/qrjdemo/006` | ![QR for track006](qrcodes/track_006.png) |
+| 007 | Kabarettmusik | Michael Pinkas | CC0 | [MP3](https://cdn.openmusic.academy/media-library/kabarettmusik-814aZvP1odZ6HRHVbwjtw4.mp3) | `https://example.com/qrjdemo/007` | ![QR for track007](qrcodes/track_007.png) |
 
 ## How to try it
 
