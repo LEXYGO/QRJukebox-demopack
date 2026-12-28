@@ -4,7 +4,7 @@ A small audiopack to try out the new audiopack feature of [QR Jukebox](https://g
 
 ## Audiopack code
 
-<img width="256" height="256" alt="Audiopack QR code" src="qrcodes/demopack.png" />
+<img width="512" height="512" alt="Audiopack QR code" src="qrcodes/demopack.png" />
 
 > [!NOTE]
 > This Demoaudiopack uses the Password **123456**, since it is just for demontration purposes, this is okay, but please use a strong and secure one for your own packs! To generate your own packs, please have a look at [GitHub](https://github.com/LEXYGO/QRJukebox/tree/development/audiopack-tools)
